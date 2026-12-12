@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { WHATSAPP_LINK } from "@/lib/constants";
+import { CONSULTATION_LINK } from "@/lib/constants";
 import SEOHead from "@/components/SEOHead";
 import ScrollReveal from "@/components/ScrollReveal";
 import TrustedProfiles from "@/components/TrustedProfiles";
@@ -143,7 +143,7 @@ const DoctorsPage = () => (
           <h2 className="text-3xl font-heading text-primary-foreground mb-4">Consult Our Specialists</h2>
           <p className="text-primary-foreground/80 mb-6">Get expert advice from the best dentists in Malviya Nagar.</p>
           <div className="flex flex-wrap justify-center gap-4">
-            <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="inline-block bg-gold text-foreground px-8 py-3.5 rounded-lg font-semibold hover:opacity-90 transition-opacity">
+            <a href={CONSULTATION_LINK} target="_blank" rel="noopener noreferrer" className="inline-block bg-gold text-foreground px-8 py-3.5 rounded-lg font-semibold hover:opacity-90 transition-opacity">
               Book Consultation
             </a>
             <Link to="/services" className="inline-block bg-primary-foreground/10 backdrop-blur-sm border border-primary-foreground/20 text-primary-foreground px-8 py-3.5 rounded-lg font-semibold hover:bg-primary-foreground/20 transition-colors">

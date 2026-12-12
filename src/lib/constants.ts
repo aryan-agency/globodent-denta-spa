@@ -1,3 +1,4 @@
+export const CONSULTATION_LINK = "https://talko.clinicizer.com/Globodent-Spa";
 export const WHATSAPP_NUMBER = "919855579244";
 export const WHATSAPP_MESSAGE = "Hey Globodent, I have some questions about the services, kindly respond and help me, Thanks!";
 export const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;

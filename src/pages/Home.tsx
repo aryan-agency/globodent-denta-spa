@@ -3,7 +3,7 @@ import { useState, useEffect, useCallback, useRef } from "react";
 import { Link } from "react-router-dom";
 import heroBg from "@/assets/hero-bg.webp";
 import logo from "@/assets/logo-new.webp";
-import { WHATSAPP_LINK, PHONE_LINK, CLINIC_ADDRESS, PHONE_NUMBER, CLINIC_HOURS, GOOGLE_MAPS_LINK } from "@/lib/constants";
+import { CONSULTATION_LINK, WHATSAPP_LINK, PHONE_LINK, CLINIC_ADDRESS, PHONE_NUMBER, CLINIC_HOURS, GOOGLE_MAPS_LINK } from "@/lib/constants";
 import ClinicSlider from "@/components/ClinicSlider";
 import ScrollReveal from "@/components/ScrollReveal";
 import TrustedProfiles from "@/components/TrustedProfiles";
@@ -199,7 +199,7 @@ const Home = () => {
               Globodent Dental Spa® is Malviya nagar's most trusted destination for premium, painless and specialist-led dentistry. Experience world-class treatment in a luxurious spa setting.
             </p>
             <div className="flex flex-wrap gap-4 animate-fade-in-up justify-center md:justify-start" style={{ animationDelay: "0.45s" }}>
-              <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="btn-glow bg-primary text-primary-foreground px-8 py-3.5 rounded-lg font-semibold text-base">
+              <a href={CONSULTATION_LINK} target="_blank" rel="noopener noreferrer" className="btn-glow bg-primary text-primary-foreground px-8 py-3.5 rounded-lg font-semibold text-base">
                 Book Consultation
               </a>
               <a href={PHONE_LINK} className="btn-glow bg-primary-foreground/10 backdrop-blur-sm border border-primary-foreground/20 text-primary-foreground px-8 py-3.5 rounded-lg font-semibold text-base">

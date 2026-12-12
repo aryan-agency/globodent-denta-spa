@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { Menu, X, Phone } from "lucide-react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import logo from "@/assets/logo-new.webp";
-import { WHATSAPP_LINK, PHONE_LINK } from "@/lib/constants";
+import { CONSULTATION_LINK, PHONE_LINK } from "@/lib/constants";
 import useScrollSpy from "@/hooks/useScrollSpy";
 
 const navLinks = [
@@ -113,7 +113,7 @@ const Navbar = () => {
             Call Now
           </a>
           <a
-            href={WHATSAPP_LINK}
+            href={CONSULTATION_LINK}
             target="_blank"
             rel="noopener noreferrer"
             className="bg-primary text-primary-foreground px-5 py-2.5 rounded-lg text-sm font-semibold hover:scale-105 hover:shadow-lg hover:shadow-primary/25 transition-all duration-300"
@@ -152,7 +152,7 @@ const Navbar = () => {
             <a href={PHONE_LINK} className="flex-1 text-center bg-secondary text-secondary-foreground py-2.5 rounded-lg font-medium">
               Call Now
             </a>
-            <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="flex-1 text-center bg-primary text-primary-foreground py-2.5 rounded-lg font-medium">
+            <a href={CONSULTATION_LINK} target="_blank" rel="noopener noreferrer" className="flex-1 text-center bg-primary text-primary-foreground py-2.5 rounded-lg font-medium">
               Book Now
             </a>
           </div>
